@@ -6,6 +6,7 @@
 | **University Roll No.** | 202401100300021 |
 | **Course** | AI316B – Software System Engineering and DevOps |
 | **Fork** | https://github.com/Adityass0925/SSED-ESE-Set-A |
+| **Pull Request** | https://github.com/atindeRR/SSED-ESE-Set-A/pull/40 |
 | **Cluster** | Minikube v1.39 (docker driver), Kubernetes v1.37, profile `bookstore` |
 | **Images** | [`owlfitter69/bookstore-frontend:1.0.0`](https://hub.docker.com/r/owlfitter69/bookstore-frontend) · [`owlfitter69/bookstore-backend:1.0.1`](https://hub.docker.com/r/owlfitter69/bookstore-backend) |
 
